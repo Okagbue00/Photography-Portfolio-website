@@ -1,0 +1,14 @@
+{
+  "name": "photography-portfolio",
+  "version": "1.0.0",
+  "description": "Photography Portfolio - Tailwind + static server scripts",
+  "license": "GPL-3.0",
+  "scripts": {
+    "build:css": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "serve": "npx http-server . -p 8080",
+    "dev": "npx concurrently \"npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch\" \"npx http-server . -p 8080\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
